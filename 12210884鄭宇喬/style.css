@@ -1,0 +1,72 @@
+  body {
+            margin: 0;
+            height: 100vh;
+            background-color: #ededed;
+            font-family: "Helvetica Neue", "Noto Sans TC", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000000;
+        }
+
+        .container {
+            max-width: 480px;
+            padding: 40px;
+        }
+
+        /* 新增：照片樣式 */
+        .profile-pic {
+            width: 120px;         /* 調整照片大小 */
+            height: 120px;        /* 調整照片大小 */
+            object-fit: cover;    /* 裁切圖片以填滿方框而不變形 */
+            border-radius: 50%;   /* 圓形大頭照，若想用方形可改為 8px */
+            margin-bottom: 24px;  /* 與下方標題的距離 */
+            border: 1px solid #ddd; /* 輕微的邊框感 */
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .line {
+            width: 40px;
+            height: 2px;
+            background-color: #111;
+            margin: 16px 0 24px 0;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.9;
+            margin: 0;
+            color: #444;
+        }
+
+        .info {
+            margin-top: 28px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .info span {
+            display: inline-block;
+            margin-right: 16px;
+        }
+/* 設定作品展示區：左右配置 */
+.photo-gallery {
+    margin-top: 25px;
+    display: flex;      /* 關鍵：讓圖片橫向排列 */
+    gap: 12px;          /* 圖片之間的距離 */
+}
+
+/* 設定圖片大小 */
+.photo-gallery img {
+    width: 100px;       /* 你可以調整這個數值來縮小圖片 */
+    height: 100px;      /* 設定高度，讓它們整齊 */
+    object-fit: cover;  /* 裁切圖片以填滿方框而不變形 */
+    border-radius: 4px; /* 增加一點圓角 */
+    border: 1px solid #ccc;
+}

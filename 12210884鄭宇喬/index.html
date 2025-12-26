@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>鄭宇喬｜自我介紹</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh; /* 改為 min-height 避免內容被切掉 */
+            background-color: #ededed;
+            font-family: "Helvetica Neue", "Noto Sans TC", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000000;
+        }
+
+        .container {
+            max-width: 480px;
+            padding: 40px;
+        }
+
+        /* 個人大頭照樣式 */
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 24px;
+            border: 1px solid #ddd;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .line {
+            width: 40px;
+            height: 2px;
+            background-color: #111;
+            margin: 16px 0 24px 0;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.9;
+            margin: 0;
+            color: #444;
+        }
+
+        .info {
+            margin-top: 28px;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 24px; /* 增加下方間距 */
+        }
+
+        .info span {
+            display: inline-block;
+            margin-right: 16px;
+        }
+
+        /* --- 新增：作品照片縮小與左右配置 --- */
+        .photo-gallery {
+            display: flex;      /* 讓內容橫向排列 */
+            gap: 12px;          /* 兩張照片的間距 */
+        }
+
+        .profile-fle {
+            width: 80px;        /* 縮小圖片寬度，可改為 60px 或 100px */
+            height: 80px;       /* 固定高度變成正方形 */
+            object-fit: cover;  /* 裁切圖片不變形 */
+            border-radius: 4px; /* 微圓角增加精緻感 */
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="images/IMG_8770.JPG" alt="鄭宇喬個人照片" class="profile-pic">
+        
+        <h1>鄭宇喬</h1>
+        <div class="line"></div>
+
+        <p>
+            設計系學生，專注於視覺表現與創作思考。  
+            擅長以繪畫作為主要媒介，透過線條與色彩傳達情緒與概念，  
+            追求簡潔、有節奏的畫面語言。
+        </p>
+
+        <div class="info">
+            <span>專長｜繪畫、手作</span>
+            <span>領域｜視覺設計</span>
+        </div>
+
+        <div class="photo-gallery">
+            <img src="images/IMG_3221.jpg" alt="作品展示1" class="profile-fle">
+            <img src="images/IMG_4970.JPG" alt="作品展示2" class="profile-fle"> 
+            <img src="images/截圖 2025-06-21 中午12.40.08.png" alt="作品展示2" class="profile-fle"> 
+            <img src="images/12210884 鄭宇喬 下午4.23.26.pdf" alt="作品展示2" class="profile-fle"> 
+        </div>
+    </div> </body>
+</html>
